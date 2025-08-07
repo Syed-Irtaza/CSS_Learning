@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+
+}
+
+.container{
+    background-color: rgb(54, 48, 48);
+    height: 100%;
+    width: 100%;
+    display: grid;
+    padding: 4rem;
+    /* grid-template-rows: 1fr 1fr; time-consuming for large-scale layout so use repeat() to go fast */
+    /* 2 rows of 100px dimension */
+    /* repeat(no.of times of repetition, unit) */
+    /* grid-template-rows: repeat(4,1fr);
+    grid-template-columns: repeat(3,1fr); */
+    /* 3 cols of 100px dimension */
+
+    grid-template-rows: repeat(6,1fr);
+    grid-template-columns: repeat(1,1fr);
+    
+    /* row-gap: 1rem;
+    column-gap: 1rem; */
+
+    gap:1rem /* set the row col gap */
+
+    /* fr-unit divides the total space proportionally */
+    /* 1fr means it takes 1 part of the available space and 2fr take 2 part */
+/* 
+    If the total space is 300px:
+
+    grid-template-columns: 1fr 2fr;
+    
+    The first column gets 100px (1 part).
+    The second column gets 200px (2 parts). */
+
+      
+}
+
+.items{
+    /* margin: 5px; */
+    background-color: rgb(100, 100, 211);
+    border: 3px solid black;
+    /* now the last items are squeezed cuz row 2 sy 3 hogyi so lets correct it and make them 3 rows*/
+    color: white;
+    font-size: 30px;
+    font-weight: bolder;
+    /* lets place text at the center */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* lets span or extand the first element and make it header */
+
+/* .header{
+    grid-column-start: 1;
+    grid-column-end: 4;
+} */
+
+/* last items as footer*/
+
+/* .footer{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+
+.side1{
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.content1{
+    grid-column-start: 2;
+    grid-column-end: 4;
+} */
+
+
+/* until we learned how to create grid using display property and create layout using grid props and also we learned how to span the grid cells/items */
+
+@media (min-width:750px) {
+    .container{
+    grid-template-rows: repeat(4,1fr);
+    grid-template-columns: repeat(3,1fr);
+    }
+    .header{
+        grid-column-start: 1;
+        grid-column-end: 4;
+    }
+    
+    /* last items as footer*/
+    
+    .footer{
+        grid-column-start: 1;
+        grid-column-end: 4;
+    }
+    
+    .side1{
+        grid-row-start: 2;
+        grid-row-end: 4;
+    }
+    
+    .content1{
+        grid-column-start: 2;
+        grid-column-end: 4;
+    }
+       
+}

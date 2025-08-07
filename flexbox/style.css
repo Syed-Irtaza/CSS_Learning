@@ -1,0 +1,102 @@
+.containner{
+    /* flex-container(parent) */
+    background-color: beige;
+    border: 5px solid black;
+    /* lets create the flexbox */
+    display: flex;
+    /* the flex-items(child elements) will be in row direction cuz it is by-default in row direction */
+    
+    /* want to arrange in column */
+    /* flex-direction: column;  */
+    /* i can specify and change the direction in between row or column only */
+    
+    /* flex-direction: column-reverse;
+    flex-direction: row ; on left-side of the flex-container 
+    flex-direction: row-reverse; on right-side of the flex-container */
+    
+    
+    /* note: you cannot use the flex-direction if u didn't use or make the box/container/div flexbox/flexcontainer by using display:flex */
+    
+    /* flex-wrap: wrap; */
+    /*  nowrap, wrap-reverse,*/
+    
+    /* use short-hand(enable us to use more than two props in a single a line) notation in which all flex props(wrap, nowrap,wrap-reverse,row,row-reverse,column,column-reverse) lies which is flex-flow: ; use all props using flex-flow but first make the container display:flex to use it */
+   
+   
+    height: 1200px;
+
+    /* justify-content sets the positioning of the component/element/flex-items according to the main-axis of the flex-container/parentbox */
+    /* justify-content:center; */
+
+    /* align-items sets the positioning of the component/element/flex-items according to the cross-axis of the flex-container/parentbox */
+    /* align-items:center; */
+    /* cross-axis is the alternate axis opposite to the main-axis in the flex-container */
+    
+
+    /* flex-direction: row; */
+    /* align-items:stretch; */
+    /* flex-wrap: wrap; */
+
+    /* when we give some height to the flex container and wrap it then we will see some spacing between the content(flex-items) when flex-items wrapped
+
+    see how to handle it
+    */
+
+    align-content:start;
+    /* this eats/ends the space b/w the content of the flex-container */
+}
+.box{
+    height: 200px;
+    /* be default flex-items are stretched */
+    width: 200px;
+    border: 2px solid rgb(202, 86, 86);
+    margin: 2px;
+    
+    /* all boxes(flex-items) will take all the remaining space of the  flex-container */
+    /* flex-grow: 1; */
+
+
+}
+#b1{
+    background-color: aqua;
+   /* ordering the flex-items within the flex-container 
+   u can order them from left to right or right to left
+   lower order will be at left-start
+   higher order will be at right start 
+   */
+    /* order: 4; */
+    /* lets change the flex shrink and grow rate when screen changes */
+    /* flex-shrink: 4; */
+    /* box1 will shrink 4x times faster then order flex-items/boxes */
+    /* flex-grow: 2; */
+    /* box1 now will grow faster than of order boxes */
+    /* its speed to catch/cover the remaining space of the flex-container increases */
+
+/* 
+    The flex property is a shorthand property for:
+
+    flex-grow
+    flex-shrink
+    flex-basis 
+
+*/
+    /* flex:2 5 1000px */
+
+}
+#b2{
+    background-color:blue;
+    /* order: 1; */
+    align-self:center;
+}
+#b3{
+    background-color: orange;
+    /* order: 3;; */
+}
+#b4{
+    background-color:palevioletred;
+    /* order: 5; */
+
+    /* flex-basis sets the initial lenght of the flex-item */
+    /* flex-basis: 100px; */
+    /* note if element is not flexible than flex-basis not effect */
+}

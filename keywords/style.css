@@ -1,0 +1,69 @@
+/* achievving paragraph(info) and image side-by-side */
+
+/* #img1{ */
+    /* for this type of positioning we use the float key-word */
+    /* float:right;
+}
+
+#img2{
+    float:right;
+}
+
+#img3{
+    float: right;
+    height: 200px; */
+    /* img3 says no one comes in its right no should float in his right side (so i am going down) so it goes down */
+    /* clear:right; */
+    /* nothing floats in the right side of the img3 */
+/* } */
+
+
+/* now lets clear the other floating element from the side of one's floating and stops them from floating them from right and left side of ours floating element */
+
+
+/* if we float left the child elements our parent container collapse */
+/* 
+.container2{
+    border: 1px solid black; */
+    /* save ur ass from collapsing */
+    /* overflow: auto;
+} */
+
+/* .items{
+    border: 1px solid black;
+    margin: 2px;
+    padding: 10px;
+    text-align: center;
+    height: 200px;
+    width: 200px;
+    background-color: aquamarine; */
+
+    /* now collapse the border by floating them left*/
+
+    /* float: left; */
+    /* the reason is that the childs overflow from their parent container */
+    
+
+    /* if u want to safe them from it set overflow auto in parent container */
+
+/* } */
+
+
+ 
+
+/* OVERFLOW */
+
+/* when content/child goes out from the parent element/container is called overflow*/
+
+.para{
+    border: 1px solid black;
+    height: 500px;
+    width: 500px;
+    /* content overflows here */
+
+    /* now control it */
+    /* overflow: auto; add scroll bar where it need either verticaly or horizontally */
+    /* overflow: hidden; delete the overflowed content */
+    overflow: scroll;
+    /* add scroll on both side vertically and horizontally */
+}

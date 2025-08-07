@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-color: bisque;
+    border: 3px solid black;
+}
+
+.box{
+    width:300px;
+    height: 100px;
+    background-color:blueviolet;
+    border-radius: 15px;
+    margin: 10px;
+    border: 1px solid black;
+    position: relative;
+    animation-name: rightMovement;
+    /* duration time for animation kitni dyr me cmplt krni iteration*/
+    animation-duration: 5s;
+    /* animation iteration kitni bar chlani aniamation*/
+    animation-iteration-count: 2;
+    /* delay of animation before starting */
+    animation-delay: 2s;
+
+    /* decide the speed of the element */
+
+    /* 
+    
+    ease - Specifies an animation with a slow start, then fast, then end slowly (this is default)
+
+    linear - Specifies an animation with the same speed from start to end
+
+    ease-in - Specifies an animation with a slow start
+
+    ease-out - Specifies an animation with a slow end
+
+    ease-in-out - Specifies an animation with a slow start and end
+
+    cubic-bezier(n,n,n,n) - Lets you define your own values in a cubic-bezier function 
+    
+    */
+
+    /* animation-timing-function:ease ; */
+    /* animation-timing-function: linear; */
+    /* animation-timing-function:ease-in ; */
+    /* animation-timing-function: ease-out; */
+    /* animation-timing-function: ease-in-out; */
+    /* animation-timing-function: cubic-bezier(0.69, 0.83, 0.07, 0.88); */
+
+    /* use inspect to add cubic-bazier carve */
+
+    /* lets play the animation in loop  */
+    /* animation-direction: alternate ; */
+    /* animation-direction: reverse; */
+    /* animation-direction: alternate-reverse; */
+
+
+    /* lets decide what to do when we reach the end points */
+
+    /* stops the element in the right direction (at destination) */
+    /* animation-fill-mode: forwards ; */
+
+    /* stops the element at source */
+    /* animation-fill-mode: backwards; */
+
+    /* animation-fill-mode: both; */
+    /* Let the div element get the style values set by the first keyframe before the animation starts, and retain the style values from the last keyframe when the animation ends */
+
+    /* play the animation active and pause it using*/
+    /* animation-play-state: ; */
+
+
+    /* short-hand notation */
+    /* animation:duration | timing-funtion | delay-iteration-count | direction | fill-mode | play-state | name */
+
+    animation: 5s linear 2s infinite alternate none running rightMovement;
+}
+
+/* lets create an animation and move the box div */
+/* adding source-destination animation*/
+@keyframes rightMovement{
+    from{
+         top: 0;
+         left: 0;
+         /* background-color: red; */
+    }
+    to{
+        top: 0;
+        left: 1200px;
+        /* background-color:rgb(196, 137, 115); */
+    }
+}
+
+@keyframes leftMovement{
+    from{
+         top: 450px;
+         left: 1350px;
+         /* background-color: red; */
+    }
+    to{
+        top: 450px;
+        left: 0px;
+        /* background-color:rgb(196, 137, 115); */
+    }
+}
+
+#box{
+    width:300px;
+    height: 100px;
+    background-color:blueviolet;
+    border-radius: 15px;
+    margin: 10px;
+    border: 1px solid black;
+    position: relative;
+
+    animation: 5s linear 2s infinite alternate none running leftMovement;
+} 
+
+#circle{
+    width:100px;
+    height: 100px;
+    background-color:blueviolet;
+    border-radius: 50px;
+    margin: 10px;
+    border: 1px solid black;
+    position: relative;
+    top:10%;
+    left: 50%;
+
+    animation: 10s ease-in-out 0s infinite alternate-reverse none running circleMovement;
+}
+
+
+@keyframes circleMovement{
+    0%{
+        top:10%;
+        left: 45%;
+    }
+    25%{
+        top:1%;
+        left: 50%;
+    }
+    50%{
+        /* top:50%;
+        left: 65%; */
+    }
+
+    75%{
+        top:45%;
+        left: 70%;
+    }
+    100%{
+        /* top:50%;
+        left: 80%; */
+    }
+    /* these 0 25 50 75 100 percentages are the timeline range when 0% time of 10s passed applied 0% wali animation jb 50% time hojy 10s then apply 50% percent wali animation */
+}

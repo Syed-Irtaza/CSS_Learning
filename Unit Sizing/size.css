@@ -1,0 +1,154 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    /*don't let browsers to set default margin padding ... this enables the developers to set margin padding of the elements according to their need*/
+} 
+
+.box1{
+border: 2px solid black;
+width: 50%;/* but 50 percent of what ... ans: it says 50% width of its immediate parent.. its immediate parent is body*/
+}
+
+.parent{
+border: solid 2px red;
+background-color: blue;
+width: 50%;
+}
+.child{
+/* child overlaps the parent */
+border: solid 2px rgb(214, 214, 27);
+background-color: aquamarine;
+width: 50%;/* lets decrease the width of child by 50% of parent's width        (50 percent of parent's width)*/ 
+}
+
+.container{
+border: solid 2px rgb(77, 77, 9);
+background-color: aquamarine;
+
+height: 100vh;/* take the 100% height of the viewport */
+width: 50vh;
+/* vh scale 1 to 100 */
+}
+
+.box1{
+    border: solid black 2px;
+    font-size: 100px;
+}
+
+
+/* em unit of sizing */
+
+ /* by daulft the font-size is 16px */
+ /* em = em's magnitube * 16px(deault font-size) 
+ 10em=10*16px=160px
+ */
+
+
+ .box {
+    background-color: lightblue;
+    border: 5px solid darkblue;
+    padding: 10px;
+    margin: 1em 0;
+  }
+  
+  .wrapper {
+    font-size: 1em;
+  }
+  
+  .px {
+    width: 200px;
+  }
+  
+  .vw {
+    width: 50vw;
+  }
+  
+  .em {
+    width: 10em;
+  }
+   
+
+
+.parent2{
+    font-size: 20px;
+}
+
+.child2{
+    font-size: 10rem;
+    background-color: aquamarine;
+    /* rem = root em */
+    /*  perent is 20px and childs is 10em so current px(pixels=20*10=200) */
+}
+
+
+.boxx1{
+  border: 1px solid black;
+  font-size: 100px;
+}
+
+
+/*
+   Absolute Unit Sizing (fixed)
+
+   px pixels
+   cm centimeters
+   mm millimeters
+   in inches
+   
+   
+
+*/ 
+
+/* 
+  Relative Unit Sizing 
+
+  em 
+  rem (root-em)
+  vh viewport height
+  vw viewport width
+  % percentage
+
+*/
+
+.papa{
+  font-size: 10px;
+  /* here the font size is 10px  */
+  border: 1px solid black;
+  /* padding-top: 10px; */
+}
+.beta{
+  font-size: 10em;
+  /* padding-top: 10em;   same as for font size*/   
+  /* now here the font size is 10em=[10(magnitude)*10(px)]px => 100px */
+  /* 1em=1*10px => 10px  */
+  /* em gets the size of this immediate parent's size as a reference */
+}
+
+
+
+/* rem is relative unit according to the root element */
+
+
+.fakeroot{
+  font-size: 2px;
+}
+
+._1stPara{
+  border:1px solid black;
+  
+  /* font-size: 10em; */
+  /* em depends on the parent if no parent exist so body tag is the parent tag of the every tag*/
+
+  font-size: 10rem;
+  /* rem is same as em but is depends on the root element  
+  (body tag) [which sets the default size 16px] not on its parent tag
+  */
+
+
+
+  /* What to use 
+  try less use of the absolute unit sizing cuz 
+  we want to create responsive design
+  */
+}

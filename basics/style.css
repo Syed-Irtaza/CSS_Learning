@@ -1,0 +1,38 @@
+.paraClass{
+    color: lawngreen !important;/* writing !important will give or assign the highest priority to the rule/property ki value ko */
+}
+#_1{
+    color: blue;/*if an element both have the class and id which sets the value of same property in this case same property is text-color id sets it blue and class sets it lawngreen in such case id will be prioritized */
+}
+p.paraClass{/* only the p tag whose class is paraClass will be selected/targeted by using 'p.paraClass' combination selector */
+    color:aquamarine;
+}
+
+body{
+    background-color: #414141;
+}
+
+p,article{/*p and article elements of HTML ara selected/targeted using p,article group selector*/
+    font-size: 20px;
+}
+
+
+.div_class{
+    color:blueviolet/* here the color property is the property of div (which has the value blueviolet) not the p tag but it inherits that color property from the div tag */
+}
+
+
+/*
+
+1. Source Order
+2. Specificity
+3. important
+4. inheritance
+
+
+these are four major building block rules of CSS when it is applied to the html element 
+these came in view and decide which will be applied when there is conflict between the same properties 
+
+( kis ki properties html tag ki style ki properties)
+
+*/

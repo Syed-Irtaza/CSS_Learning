@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    width: 250px;
+    height: 300px;
+    border: solid 1px black;
+    padding: 10px;
+    box-sizing: border-box;
+    
+    /* 
+    with this box retain its size and not expand further if we add padding and border ... the inner content shrinks to accomodate the padding and border to retain the same height and width same as before; */
+    
+    /* now lets change block element into inline element */
+    
+    /* display: inline; */
+}
+
+
+div{
+    border: solid 1px black;
+    /* now lets change block element into inline element */
+
+    /* display: inline; */
+
+}
+
+
+span{
+    border: 3px solid green ;
+    margin:10px;
+    /* inline elements support margin only on left and right side  */
+    padding: 10px;
+    height: 100px;
+    width: 200px;
+    /* dont supports the height and width */
+
+    /* now lets change inline-element into block element */
+
+    /* display: block; */
+/* 
+    now we will force inline element to adapt some properties of block element which enable us to add vertical margin and height and width to the inline element;  */
+
+    /* display: inline-block; */
+
+    
+}

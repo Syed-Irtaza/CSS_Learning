@@ -1,0 +1,60 @@
+.box{
+    width: 300px;
+    height: 300px;
+    border: 1px solid black;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    transition: all 1s linear;
+}
+p{
+    font-size: 30px;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+}
+.box:hover{
+    /* transform: rotate(260deg ); */
+
+    /* scaling ... chota bara the sizing */
+    /* transform: scale(2); */
+    /* 2x the element */
+
+    /* transform: scale(0.5); */
+
+    /* negative rotation in anti-clockwise */
+
+    /* transform: rotate(-40deg); */
+
+    /* now tilt the element add skewness */
+     
+    /* transform: skew(-40deg); neg*/
+    /* transform: skew(45deg); pos*/
+
+    /* movement */
+    /* translate(x-direction,y-direction) */
+    /* transform: translate(500px,500px); diagonal movement*/
+    /* transform: translate(500px); */
+    
+
+    
+    /* transform: translate(0px,200px); */
+    /* transform: skewY(45deg); vertical tilt*/
+    /* transform: skewX(45deg); horizontal tilt*/
+    /* transform: rotateX(40deg); sequeeze hortizontally*/
+    /* transform: rotateY(40deg); squeeze vertically*/
+    /* transform: translate(0px,-200px) */
+
+    /* transform: rotateZ(45deg);same as simple rotate function */
+    /* transform: scaleX(2); expand horizontally*/
+    /* transform: scaleY(2); expand vertically*/
+
+    transform: matrix(0,1,1,1,1,0);
+}

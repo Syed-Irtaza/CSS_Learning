@@ -1,0 +1,35 @@
+h1{
+    font-size: 20px;
+}
+
+/* p{
+    font-size: 30px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    /* this (Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif) is kind of a fall-back system agr ek font ni chala tou next try kro usko chalo agr wo bhi ni chala tou next and so on */
+    /* font-weight: 900;
+    line-height: 100px; 
+    
+}*/
+
+p,h1{
+    font-family: "Protest Guerrilla", sans-serif;
+    font-size: 40px;
+    /* font-style: italic; */
+}
+
+#para1{
+    background-color: orange;
+}
+
+#para2{
+    background-color: rgb(0, 0, 0);
+    color:rgb(255,255 ,255 );
+}
+
+#para3{
+    background-color: rgba(0, 0, 0, 0.409);
+}
+
+#para4{
+    background-color: hsl(240, 100%, 50%);
+}

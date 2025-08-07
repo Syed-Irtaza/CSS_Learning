@@ -1,0 +1,108 @@
+/* .box{
+    height: 400px;
+    width: 400px;
+    background-color: aquamarine;
+    border: 2px solid black
+} */
+
+/* if display size goes below than change the div color */
+/*  is sy nichy ni jana  */
+/* this is dead-end if screen size goes down even 1px this query will not work */
+/* this will be applicable only if screen-sizes equal to 500px or above */
+
+/* if(screensize>=500px) blueviolet*/
+
+/* @media  (min-width:500px)  {
+    .box{
+     background-color: blueviolet;   
+    }
+} */
+
+/* else if(screensize<500px) aquamarine */
+
+/* if(screensize<=1000px) red*/
+/* @media  (max-width:500px)  {
+    .box{
+     background-color:red;
+    }
+} */
+/* else if(screensize>1000px) aquamarine */
+
+/*  set range */
+
+/* @media (min-width:400px) and (max-width:800px){
+    .box{
+        background-color: orange;
+    }
+} */
+
+/* 
+.container{
+    height: 400px;
+    width: 400px;
+    background-color: beige;
+    border: 2px solid black;
+    display: flex;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: aquamarine;
+    border: 1px solid black;
+    margin: 5px;
+}
+
+@media (min-width:640px){
+    .container{
+        flex-direction: row;
+    }
+}
+
+
+@media (max-width:640px){
+    .container{
+        flex-direction: column;
+    }
+} */
+
+
+
+
+.container{
+    background-color: bisque;
+    border: 2px solid black;
+    display: flex;
+    width: 500px;
+    padding: 10px;
+}
+
+#boxleft{
+    background-color: aquamarine;
+    border: 2px solid black;
+    width: 50%;
+}
+
+#boxright{
+    background-color: yellow;
+    border: 2px solid black;
+    width: 50%;
+
+}
+
+p{
+    border: 1px solid brown;
+    margin: 5px;
+}
+
+img{
+    height: 150px;
+    width:  150px;
+    padding: 5px;
+}
+
+@media (max-width:640px) {
+    .container{
+        flex-direction: column;
+    }
+}
